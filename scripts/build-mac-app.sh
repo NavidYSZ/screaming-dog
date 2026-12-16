@@ -34,6 +34,7 @@ npm run build
 rm -rf "$STAGE"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources/app"
 RES="$APP/Contents/Resources"
+cp "$ROOT/LICENSE" "$ROOT/THIRD_PARTY_NOTICES.md" "$RES/"
 
 step "Swift-Hülle kompilieren"
 swiftc -O -swift-version 6 -target "$(uname -m)-apple-macos13.0" \

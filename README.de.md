@@ -94,3 +94,7 @@ sqlite3 "$HOME/Library/Application Support/Screaming Dog/crawls/<id>.db" "select
 - Kein JavaScript-Rendering: bewertet wird das ausgelieferte HTML.
 - Höchstens 100.000 URLs pro Crawl, weil die Oberfläche alle Tabellenzeilen im Fenster hält.
 - Das URL-Limit zählt Seiten, Bilder, CSS/JS und externe Links zusammen.
+
+## Lizenz
+
+Screaming Dog steht unter der [MIT-Lizenz](LICENSE). Angaben zu den verwendeten Symbolen findest du in den [Hinweisen zu Drittanbietern](THIRD_PARTY_NOTICES.md).

@@ -1,6 +1,7 @@
 {
   "name": "screaming-dog",
   "version": "0.1.0",
+  "license": "MIT",
   "private": true,
   "type": "module",
   "description": "A local technical SEO crawler for macOS and the browser, with SQLite storage and MCP tools.",

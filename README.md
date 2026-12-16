@@ -94,4 +94,8 @@ same server. See [Contributing](CONTRIBUTING.md) to run checks or report a bug.
 
 Maintained by [NavidYSZ](https://github.com/NavidYSZ).
 Screaming Dog is an independent project with no affiliation to Screaming Frog.
-See [third-party notices](THIRD_PARTY_NOTICES.md) for icon credits.
+
+## License
+
+Screaming Dog is available under the [MIT License](LICENSE). See the
+[third-party notices](THIRD_PARTY_NOTICES.md) for icon credits.
