@@ -1,0 +1,50 @@
+{
+  "name": "screaming-dog",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A local technical SEO crawler for macOS and the browser, with SQLite storage and MCP tools.",
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c auto \"node --watch server/index.ts\" \"vite\"",
+    "build": "vite build",
+    "start": "NODE_ENV=production node server/index.ts",
+    "typecheck": "tsc --noEmit",
+    "app:build": "bash scripts/build-mac-app.sh",
+    "app": "npm run app:build && open \"build/Screaming Dog.app\"",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@hono/node-server": "^2.1.7",
+    "cheerio": "^1.2.0",
+    "hono": "^4.13.18",
+    "robots-parser": "^3.0.1"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "^5.3.0",
+    "@fontsource-variable/jetbrains-mono": "^5.3.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@tanstack/react-virtual": "^3.14.26",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "clsx": "^2.1.1",
+    "concurrently": "^10.0.7",
+    "lucide-react": "^1.72.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8",
+    "zustand": "^5.1.0"
+  },
+  "engines": {
+    "node": ">=26"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NavidYSZ/screaming-dog.git"
+  }
+}

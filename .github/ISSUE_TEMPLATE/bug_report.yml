@@ -1,0 +1,26 @@
+name: Bug report
+description: Report a reproducible problem in English or German.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use sample HTML and example.org URLs. Omit private domains, credentials, databases, screenshots of client data and chat logs.
+  - type: input
+    id: environment
+    attributes:
+      label: Version, operating system, Node version and interface
+      placeholder: "e.g. macOS 26, Node 26, browser, commit SHA"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce this with sample data?
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: What happened and what did you expect?
+    validations:
+      required: true
