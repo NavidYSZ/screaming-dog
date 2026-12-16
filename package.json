@@ -11,7 +11,8 @@
     "typecheck": "tsc --noEmit",
     "app:build": "bash scripts/build-mac-app.sh",
     "app": "npm run app:build && open \"build/Screaming Dog.app\"",
-    "test": "node --test tests/*.test.mjs"
+    "test": "node --test tests/*.test.mjs",
+    "demo": "npm run build && SD_DATA_DIR=./data/demo node examples/shop.mjs && SD_DATA_DIR=./data/demo PORT=4401 npm start"
   },
   "dependencies": {
     "@hono/node-server": "^2.1.7",

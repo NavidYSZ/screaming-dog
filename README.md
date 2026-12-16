@@ -51,9 +51,15 @@ assets and external links. The interface holds the results table in memory.
 
 ### Try an audit without contacting a website
 
-Run `npm test`. The [test suite](tests/crawler.test.mjs) simulates a small shop,
-checks a blocked path, a broken link and a noindex cart, then reopens the
-temporary SQLite database and verifies the results.
+After `npm ci`, run `npm run demo`. Open [127.0.0.1:4401](http://127.0.0.1:4401)
+and select **shop.example** under **Letzte Crawls**. The sample uses the
+real crawler and local mock responses. Its database lives under `data/demo/`.
+
+Click **Fehler** to find the two broken links on the boots page. Trace
+`/boots/ridge` and `/size-chart` to their source. Then check the redirect
+from `/sale` and compare the noindex cart with the canonicalised product
+variant. The [shop fixture](examples/shop.mjs) contains all the sample
+pages. Run `npm test` for the [automated checks](tests/crawler.test.mjs).
 
 ## Connect an MCP client
 

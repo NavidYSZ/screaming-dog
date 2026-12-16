@@ -2,7 +2,11 @@
 
 [English](README.md) · [Mitmachen](CONTRIBUTING.md)
 
-Screaming Dog läuft lokal im Browser oder als Mac-App. Für einen ersten Test ohne externe Website kannst du nach `npm ci` den Befehl `npm test` ausführen. Die Tests simulieren einen Shop und prüfen unter anderem Weiterverarbeitung und Speicherung der Ergebnisse.
+Nach `npm ci` kannst du mit `npm run demo` einen fiktiven Shop untersuchen.
+Öffne [127.0.0.1:4401](http://127.0.0.1:4401) und wähle unter **Letzte Crawls**
+den Eintrag **shop.example**. Suche nach den beiden defekten Links auf der
+Seite für Wanderschuhe. Die Beispieldaten liegen getrennt unter `data/demo/`.
+Für den Beispielcrawl wird keine externe Website aufgerufen.
 
 SEO-Crawler im Stil von Screaming Frog, als lokale macOS-App. Crawlt eine Website (oder eine URL-Liste) und zeigt technische und inhaltliche Probleme: Statuscodes, Titles, Descriptions, Überschriften, Canonicals, Directives, Hreflang, Sitemaps, strukturierte Daten, Bilder, Links.
 

@@ -22,6 +22,7 @@ jobs:
       - run: npm ci --no-audit --no-fund
       - run: npm run typecheck
       - run: npm test
+      - run: SD_DATA_DIR=./data/demo node examples/shop.mjs
       - if: runner.os == 'Linux'
         run: npm run build
       - if: runner.os == 'macOS'
